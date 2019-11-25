@@ -7,7 +7,7 @@ The main objective is to develop a consistent data schema, that can be easily ex
 * facilitates queries
 3)	Property arrays (like density as a function of the temperature) are represented as arrays of dictionaries: 
 
-`---
+---
 "vapor_pressure": 
 [	 
 	{
@@ -27,7 +27,7 @@ The main objective is to develop a consistent data schema, that can be easily ex
 		"information": "absolute",
 	}
 ]
-----`
+---
 * Supports the readability of the documents
 * Facilitates the addition of new single measured values
 * Facilitates the addition of new keywords/attributes to individual properties
