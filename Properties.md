@@ -74,7 +74,7 @@ There are three mandatory keywords in each JSON:
 * Unit: contains the unit of that property.
 * Value: A numerical value
 Example of a JSON Object - mandatory elements:
-```javascript
+```
 "saybolt_color": [
 	{
 # test method for the current property (saybolt color)
