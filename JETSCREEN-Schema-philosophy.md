@@ -7,7 +7,7 @@ The basic schema of fuel data is divided into three parts:
 2.	Composition section: example aromatics, contaminants etc
 3.	Properties section: like acidity, distillation, flash point, etc
 
-### https://github.com/JETSCREEN-h2020/FuelDatabase/wiki/Convention
+### [Convention}(https://github.com/JETSCREEN-h2020/FuelDatabase/wiki/Convention)
 
 ### https://github.com/JETSCREEN-h2020/FuelDatabase/wiki/Header
 
