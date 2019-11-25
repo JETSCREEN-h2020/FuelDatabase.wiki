@@ -1,10 +1,10 @@
 The main objective is to develop a consistent data schema, that can be easily extended but at the same time allows systematic queries of the data set. In the following section the conventions that are used and their rationale are explained.
 1)	Each property and composition property is represented as an array:
-* To enable easy and flexible inclusion of additional values e.g. from a different test method or repeated measurements.
-* To facilitate the writing of generic programming script that is only loosely coupled to any specific property.
+   * To enable easy and flexible inclusion of additional values e.g. from a different test method or repeated measurements.
+   * To facilitate the writing of generic programming script that is only loosely coupled to any specific property.
 2)	The naming pattern for properties: propertyname_detail 
 (e.g. distillation_residue, distillation_loss):
-* facilitates queries
+   * facilitates queries
 3)	Property arrays (like density as a function of the temperature) are represented as arrays of dictionaries: 
 
 ```javascript
