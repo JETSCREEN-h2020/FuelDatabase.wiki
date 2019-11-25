@@ -52,4 +52,4 @@ The header contains the meta information about the fuel, the version of the sche
 	}
 ```
 
-### https://github.com/JETSCREEN-h2020/FuelDatabase/wiki/JETSCREEN-Schema-philosophy[Back -- Schema Philosophy]
+### [Back -- Schema Philosophy](https://github.com/JETSCREEN-h2020/FuelDatabase/wiki/JETSCREEN-Schema-philosophy)
