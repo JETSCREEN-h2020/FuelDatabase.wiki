@@ -32,4 +32,4 @@ The main objective is to develop a consistent data schema, that can be easily ex
 * Facilitates the addition of new single measured values
 * Facilitates the addition of new keywords/attributes to individual properties
 
-### https://github.com/JETSCREEN-h2020/FuelDatabase/wiki/JETSCREEN-Schema-philosophy[Back -- Schema Philosophy]
+### [Back -- Schema Philosophy](https://github.com/JETSCREEN-h2020/FuelDatabase/wiki/JETSCREEN-Schema-philosophy)
