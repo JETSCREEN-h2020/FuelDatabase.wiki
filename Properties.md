@@ -1,5 +1,5 @@
 The properties part contains all the properties, in the following described by the keyword extracted from fuel quality reports:
-----
+```javascript
 "property": {  # properties starts
 		"saybolt_color":[],
 		"acidity_total": [],
@@ -66,7 +66,7 @@ The properties part contains all the properties, in the following described by t
 		"material_compatibility": []
 	}  # properties end
 }
-----
+```
 ### Mandatory Keyword for Properties
 There are three mandatory keywords in each JSON:
 * test
@@ -74,7 +74,7 @@ There are three mandatory keywords in each JSON:
 * Unit: contains the unit of that property.
 * Value: A numerical value
 Example of a JSON Object - mandatory elements:
-----
+```javascript
 "saybolt_color": [
 	{
 # test method for the current property (saybolt color)
@@ -85,10 +85,10 @@ Example of a JSON Object - mandatory elements:
 		"value": 27.0
 	}
 ],
-----
+```
 Property = array of dictionaries
 If the same fuel property is tested with a different test method, we can directly append a similar dictionary structure to the already existing one:
-----
+```javascript
 "hydrogen_content": [
 	{
 		"test_method": "D5291", 
@@ -101,7 +101,7 @@ If the same fuel property is tested with a different test method, we can directl
 		"value": 14.94
 	}
 ],
-----
+```
 
 Additional keywords
 * Apart from the three mandatory keywords, there are some other keywords that describe that property:
@@ -111,7 +111,7 @@ Additional keywords
 * Uncertainty: The property value is subject to variation (±)
 Recap property array of dictionaries for JSON fuel file
 
-----
+```javascript
 "vapor_pressure": 
 [	 
 	{
@@ -131,6 +131,6 @@ Recap property array of dictionaries for JSON fuel file
 		"information": "absolute",
 	}
 ]
-----
+```
 
 ### https://github.com/JETSCREEN-h2020/FuelDatabase/wiki/JETSCREEN-Schema-philosophy[Back -- Schema Philosophy]
