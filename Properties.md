@@ -133,4 +133,4 @@ Recap property array of dictionaries for JSON fuel file
 ]
 ```
 
-### https://github.com/JETSCREEN-h2020/FuelDatabase/wiki/JETSCREEN-Schema-philosophy[Back -- Schema Philosophy]
+### [Back -- Schema Philosophy](https://github.com/JETSCREEN-h2020/FuelDatabase/wiki/JETSCREEN-Schema-philosophy)
