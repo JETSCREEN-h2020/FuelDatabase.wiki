@@ -7,27 +7,27 @@ The main objective is to develop a consistent data schema, that can be easily ex
 * facilitates queries
 3)	Property arrays (like density as a function of the temperature) are represented as arrays of dictionaries: 
 
-----
-"vapor_pressure": 
-[	 
-	{
-		"test_method": "D6378", 
-		"temperature_unit": "C", 
-		"temperature_value": 20.0, 
-		"unit": "psi", 
-		"value": 0.07, 
-		"information": "Absolute"
-	},
-	{
-		"test_method": "D6378",
-		"temperature_unit": "C",
-		"temperature_value": 40.0,
-		"unit": "psi",
-		"value": 26.5,
-		"information": "absolute",
-	}
-]
-----
+`---`
+`"vapor_pressure": `
+`[	 `
+	`{`
+		`"test_method": "D6378", `
+		`"temperature_unit": "C", `
+		`"temperature_value": 20.0, `
+		`"unit": "psi", `
+		`"value": 0.07, `
+		`"information": "Absolute"`
+	`},`
+	`{`
+		`"test_method": "D6378",`
+		`"temperature_unit": "C",`
+		`"temperature_value": 40.0,`
+		`"unit": "psi",`
+		`"value": 26.5,`
+		`"information": "absolute",`
+	`}`
+`]`
+`----`
 * Supports the readability of the documents
 * Facilitates the addition of new single measured values
 * Facilitates the addition of new keywords/attributes to individual properties
