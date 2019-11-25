@@ -7,4 +7,4 @@ Furthermore, several scripts are developed to ensure data quality in the followi
 . Uniformity: Content harmonization ensured by checking units in comparison with a unit reference list
 The actual data quality report will be handed to the user of the database by request.
 
-### https://github.com/JETSCREEN-h2020/FuelDatabase/wiki/JETSCREEN-Schema-philosophy[Back -- Schema Philosophy]
+### [Back -- Schema Philosophy](https://github.com/JETSCREEN-h2020/FuelDatabase/wiki/JETSCREEN-Schema-philosophy)
