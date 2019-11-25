@@ -1,5 +1,5 @@
 The header contains the meta information about the fuel, the version of the schema is specified, fuel meta data like the fuel_ID, the constituents of the blend, the origin of the information and a  change history. 
-----
+```javascript
 "header": { #header starts
 	“schema_id” : “IS given by schema developer (to be defined)”,
 	"name": "name of the fuel",
@@ -50,6 +50,6 @@ The header contains the meta information about the fuel, the version of the sche
 			"corresponding IDs listed in the file"
 		]
 	}
-----
+```
 
 ### https://github.com/JETSCREEN-h2020/FuelDatabase/wiki/JETSCREEN-Schema-philosophy[Back -- Schema Philosophy]
