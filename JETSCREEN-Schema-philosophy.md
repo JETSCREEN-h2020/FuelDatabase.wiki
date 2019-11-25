@@ -9,10 +9,10 @@ The basic schema of fuel data is divided into three parts:
 
 ### [Convention](https://github.com/JETSCREEN-h2020/FuelDatabase/wiki/Convention)
 
-### https://github.com/JETSCREEN-h2020/FuelDatabase/wiki/Header
+### [Header](https://github.com/JETSCREEN-h2020/FuelDatabase/wiki/Header)
 
-### https://github.com/JETSCREEN-h2020/FuelDatabase/wiki/Composition
+### [Composition](https://github.com/JETSCREEN-h2020/FuelDatabase/wiki/Composition)
 
-### https://github.com/JETSCREEN-h2020/FuelDatabase/wiki/Properties
+### [Properties](https://github.com/JETSCREEN-h2020/FuelDatabase/wiki/Properties)
 
-### https://github.com/JETSCREEN-h2020/FuelDatabase/wiki/Data-Quality
+### [Data Quality](https://github.com/JETSCREEN-h2020/FuelDatabase/wiki/Data-Quality)
